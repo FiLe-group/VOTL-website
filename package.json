@@ -1,6 +1,6 @@
 {
   "name": "votl-website",
-  "version": "2.3.3",
+  "version": "2.3.4",
   "license": "MIT",
   "description": "VOTL bot website",
   "repository": "github:FiLe-group/VOTL-website",
@@ -15,30 +15,30 @@
     "prepare": "pnpm run typegen"
   },
   "dependencies": {
-    "@chakra-ui/react": "3.37.0",
+    "@chakra-ui/react": "3.38.0",
     "@emotion/react": "11.14.0",
-    "@tanstack/react-query": "5.105.0",
-    "@vikejs/hono": "0.4.1",
-    "hono": "4.13.11",
+    "@tanstack/react-query": "5.109.0",
+    "@vikejs/hono": "0.4.4",
+    "hono": "5.0.6",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-icons": "5.7.0",
-    "vike": "0.4.268",
-    "vike-react": "0.6.32",
-    "vike-react-query": "0.1.14",
-    "vike-react-zustand": "0.1.11",
-    "zustand": "5.0.16"
+    "vike": "0.5.1",
+    "vike-react": "0.6.35",
+    "vike-react-query": "0.1.15",
+    "vike-react-zustand": "0.1.12",
+    "zustand": "5.1.1"
   },
   "devDependencies": {
-    "@chakra-ui/cli": "3.37.0",
-    "@types/node": "26.6.6",
-    "@types/react": "19.3.0",
+    "@chakra-ui/cli": "3.38.0",
+    "@types/node": "26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "@vitejs/plugin-react": "6.1.2",
-    "prettier": "3.9.10",
-    "typescript": "7.0.2",
-    "vite": "8.3.3",
-    "wrangler": "4.156.0"
+    "@vitejs/plugin-react": "6.4.0",
+    "prettier": "3.10.3",
+    "typescript": "7.1.2",
+    "vite": "8.4.6",
+    "wrangler": "4.177.0"
   },
   "type": "module"
 }

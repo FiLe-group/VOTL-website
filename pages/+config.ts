@@ -7,7 +7,10 @@ import vikeReactZustand from "vike-react-zustand/config";
 const config: Config = {
   Layout: LayoutBase,
   extends: [vikeReact, vikeReactQuery, vikeReactZustand],
-  prerender: true,
+  prerender: {
+    // Keep dist/server after pre-rendering: `vike preview` runs +server.ts from there
+    keepDistServer: true,
+  },
   ssr: false,
 
   queryClientConfig: {
